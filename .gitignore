@@ -1,0 +1,16 @@
+# секреты
+.env
+
+# тяжёлые артефакты обучения ДЗ №1 (≈3 ГБ) — в репозиторий не кладём
+best_model/
+checkpoints/
+
+# служебное
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+run.log
+make_nb.py
+ДЗ_01_проверка.ipynb
+Объяснение_ДЗ_01.*
+lesson-01/
